@@ -1,0 +1,11 @@
+# Node
+node_modules/
+.env
+
+# React
+client/node_modules/
+client/build/
+
+# Python
+ml-service/__pycache__/
+ml-service/env/
